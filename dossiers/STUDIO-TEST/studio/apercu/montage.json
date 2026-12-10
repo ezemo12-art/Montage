@@ -1,0 +1,131 @@
+{
+ "ips": 24,
+ "largeur": 540,
+ "hauteur": 960,
+ "duree": 8.6,
+ "sortie": "/home/user/Montage/dossiers/STUDIO-TEST/studio/apercu/apercu.mp4",
+ "plans": [
+  {
+   "dossier": "/home/user/Montage/dossiers/STUDIO-TEST/studio/apercu/frames/p1",
+   "debut": 0.0,
+   "fin": 2.12,
+   "pas": 2,
+   "fondu": 0.2
+  },
+  {
+   "dossier": "/home/user/Montage/dossiers/STUDIO-TEST/studio/apercu/frames/p2",
+   "debut": 2.12,
+   "fin": 4.4799999999999995,
+   "pas": 2,
+   "fondu": 0.2
+  },
+  {
+   "dossier": "/home/user/Montage/dossiers/STUDIO-TEST/studio/apercu/frames/p3",
+   "debut": 4.4799999999999995,
+   "fin": 8.6,
+   "pas": 2,
+   "fondu": 0.2
+  }
+ ],
+ "audio": [
+  {
+   "fichier": "/home/user/Montage/dossiers/STUDIO-TEST/voix.mp3",
+   "debut": 0.0,
+   "volume": 1.0
+  },
+  {
+   "fichier": "/home/user/Montage/bibliotheque/sons/impact.mp3",
+   "debut": 0.0,
+   "volume": 0.55
+  },
+  {
+   "fichier": "/home/user/Montage/bibliotheque/sons/impact.mp3",
+   "debut": 0.9,
+   "volume": 0.55
+  },
+  {
+   "fichier": "/home/user/Montage/bibliotheque/sons/woosh.mp3",
+   "debut": 1.9700000000000002,
+   "volume": 0.35
+  },
+  {
+   "fichier": "/home/user/Montage/bibliotheque/sons/woosh.mp3",
+   "debut": 4.329999999999999,
+   "volume": 0.35
+  },
+  {
+   "fichier": "/home/user/Montage/bibliotheque/sons/nappe-enquete.mp3",
+   "debut": 0.0,
+   "volume": 0.14,
+   "duree": 8.6
+  }
+ ],
+ "textes": [
+  {
+   "texte": "STOP.",
+   "debut": 0.0,
+   "fin": 2.785,
+   "taille": 75,
+   "y": 0.7,
+   "couleur": "rouge"
+  },
+  {
+   "texte": "PENSES-TU COMME UN CRIMINEL ?",
+   "debut": 0.9,
+   "fin": 2.785,
+   "taille": 75,
+   "y": 0.615,
+   "couleur": "ivoire"
+  },
+  {
+   "texte": "POUR TROUVER CE",
+   "debut": 3.06,
+   "fin": 3.71,
+   "taille": 42,
+   "y": 0.36,
+   "couleur": "ivoire"
+  },
+  {
+   "texte": "QUI CLOCHE.",
+   "debut": 3.71,
+   "fin": 4.56,
+   "taille": 42,
+   "y": 0.36,
+   "couleur": "ivoire"
+  },
+  {
+   "texte": "ATTENTION,",
+   "debut": 4.56,
+   "fin": 5.39,
+   "taille": 42,
+   "y": 0.36,
+   "couleur": "ivoire"
+  },
+  {
+   "texte": "UN SEUL DÉTAIL",
+   "debut": 5.39,
+   "fin": 5.97,
+   "taille": 42,
+   "y": 0.36,
+   "couleur": "ambre"
+  },
+  {
+   "texte": "PEUT TOUT CHANGER.",
+   "debut": 5.97,
+   "fin": 7.6,
+   "taille": 42,
+   "y": 0.36,
+   "couleur": "ivoire"
+  }
+ ],
+ "images": [
+  {
+   "fichier": "/home/user/Montage/archiviste/poses/archi-explique.png",
+   "debut": 0.0,
+   "fin": 8.6,
+   "x": 0.2,
+   "y": 0.27,
+   "echelle": 0.28
+  }
+ ]
+}

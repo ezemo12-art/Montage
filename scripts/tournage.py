@@ -46,7 +46,7 @@ def bpy_run(script: str, arg: pathlib.Path, journal: pathlib.Path) -> None:
 PLANS_TYPES = [  # rotation de valeurs de plans, comme un monteur : large → moyen → gros plan
     {"valeur": "large", "focale": 24, "ouverture": 4.0, "mouvement": "travelling", "recul": 3.4, "avance": 0.6, "haut": 0.35},
     {"valeur": "moyen", "focale": 40, "ouverture": 2.8, "mouvement": "orbite", "recul": 1.9, "angle": 14, "haut": 0.3},
-    {"valeur": "gros_plan", "focale": 85, "ouverture": 1.8, "mouvement": "travelling", "recul": 0.9, "avance": 0.18, "haut": 0.22},
+    {"valeur": "gros_plan", "focale": 60, "ouverture": 2.2, "mouvement": "travelling", "recul": 1.25, "avance": 0.25, "haut": 0.35},
 ]
 
 
@@ -181,9 +181,14 @@ def monter(sb: dict, dossier: pathlib.Path, qualite: str) -> pathlib.Path:
         t_mots = [ws[trouver(ws, L.get("mot", L["texte"]), 0)]["s"] if j else 0.0 for j, L in enumerate(lignes)]
         fin_hook = fin_hook or (ws[min(len(ws) - 1, trouver(ws, lignes[-1].get("mot", lignes[-1]["texte"]), 0) +
                                        len(lignes[-1]["texte"].split()) - 1)]["e"] + 0.35)
-        for j, L in enumerate(lignes):
-            m["textes"].append({"texte": L["texte"].upper(), "debut": t_mots[j], "fin": fin_hook, "taille": int(150 * e),
-                                "y": 0.70 - 0.085 * j, "couleur": L.get("couleur", "ivoire")})
+        y = 0.74
+        for j, L in enumerate(lignes):  # lignes empilées sans chevauchement : taille selon la longueur, retour à la ligne compté
+            taille = 150 if len(L["texte"]) <= 12 else 104
+            nb = max(1, math.ceil(len(L["texte"]) * taille * 0.52 / (FORMAT["largeur"] * 0.86)))
+            y -= (taille * 1.15 * nb / 2) / FORMAT["hauteur"]
+            m["textes"].append({"texte": L["texte"].upper(), "debut": t_mots[j], "fin": fin_hook, "taille": int(taille * e),
+                                "y": round(y, 3), "couleur": L.get("couleur", "ivoire")})
+            y -= (taille * 1.15 * nb / 2 + 24) / FORMAT["hauteur"]
             m["audio"].append({"fichier": str(SONS / "impact.mp3"), "debut": t_mots[j], "volume": 0.55})
     if sb.get("sous_titres", True):
         cles = {c.lower() for c in sb.get("mots_cles", [])}

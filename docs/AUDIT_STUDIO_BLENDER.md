@@ -68,7 +68,7 @@ existait, ce qui a changé, ce qui a été **réellement testé**, et ce qui ne 
 
 ## 5. Ce qui est fait et testé / ce qui ne l'est pas
 
-Voir le tableau à jour en fin de `studio/README.md` et le compte rendu de session.
+Voir le tableau en fin de `studio/README.md`. Test de bout en bout réussi : `dossiers/STUDIO-TEST` (7,2 s de voix → 3 plans large/moyen/gros plan → aperçu 540×960 de 8,6 s, H.264 + AAC), 111 images rendues en ≈ 48 min (≈ 26 s/image).
 
 ## 6. Décisions à prendre par l'utilisateur
 

@@ -71,20 +71,20 @@
       "phrase": "Attention, un seul détail peut tout changer.",
       "valeur": "gros_plan",
       "camera": {
-        "focale": 85,
-        "ouverture": 1.8,
+        "focale": 60,
+        "ouverture": 2.2,
         "cible": "loupe",
         "mouvement": "travelling",
         "de": [
-          0.465,
-          0.4,
-          1.02
+          0.588,
+          0.05,
+          1.15
         ],
         "tremble": 0.6,
         "vers": [
-          0.402,
-          0.58,
-          0.976
+          0.5,
+          0.3,
+          1.08
         ]
       },
       "fondu": 0.2

@@ -195,7 +195,8 @@ def lumiere(l: dict):
         data.spot_size = math.radians(l.get("angle", 45)); data.spot_blend = 0.4
     o = bpy.data.objects.new(data.name, data)
     bpy.context.collection.objects.link(o)
-    o.visible_camera = l.get("visible", False)   # une lampe de studio ne se voit pas à l'image
+    o.visible_camera = l.get("visible", False)   # une lampe de studio ne se voit pas à l'image…
+    o.visible_transmission = l.get("visible", False)  # …ni à travers une vitre
     o.location = l.get("pos", (0, 0, 3))
     if "cible" in l:
         d = Vector(l["cible"]) - o.location

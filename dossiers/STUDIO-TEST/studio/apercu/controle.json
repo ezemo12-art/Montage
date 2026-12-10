@@ -1,0 +1,146 @@
+{
+ "fichier": "/home/user/Montage/dossiers/STUDIO-TEST/studio/apercu/apercu.mp4",
+ "ffprobe": {
+  "programs": [],
+  "streams": [
+   {
+    "codec_type": "video",
+    "width": 540,
+    "height": 960,
+    "r_frame_rate": "24/1"
+   },
+   {
+    "codec_type": "audio",
+    "r_frame_rate": "0/0"
+   }
+  ],
+  "format": {
+   "duration": "8.597000"
+  }
+ },
+ "plans": {
+  "p1": {
+   "images": 28,
+   "mesures": [
+    {
+     "moyenne": 0.072,
+     "brule": 0.0001,
+     "noir": 0.2658
+    },
+    {
+     "moyenne": 0.07,
+     "brule": 0.0001,
+     "noir": 0.282
+    },
+    {
+     "moyenne": 0.066,
+     "brule": 0.0001,
+     "noir": 0.2932
+    },
+    {
+     "moyenne": 0.062,
+     "brule": 0.0,
+     "noir": 0.3092
+    },
+    {
+     "moyenne": 0.062,
+     "brule": 0.0,
+     "noir": 0.3178
+    },
+    {
+     "moyenne": 0.063,
+     "brule": 0.0,
+     "noir": 0.3125
+    },
+    {
+     "moyenne": 0.065,
+     "brule": 0.0,
+     "noir": 0.312
+    }
+   ],
+   "alertes": []
+  },
+  "p2": {
+   "images": 31,
+   "mesures": [
+    {
+     "moyenne": 0.292,
+     "brule": 0.0003,
+     "noir": 0.1864
+    },
+    {
+     "moyenne": 0.296,
+     "brule": 0.0003,
+     "noir": 0.1875
+    },
+    {
+     "moyenne": 0.308,
+     "brule": 0.0003,
+     "noir": 0.1909
+    },
+    {
+     "moyenne": 0.326,
+     "brule": 0.0003,
+     "noir": 0.1869
+    },
+    {
+     "moyenne": 0.344,
+     "brule": 0.0,
+     "noir": 0.1809
+    },
+    {
+     "moyenne": 0.353,
+     "brule": 0.0,
+     "noir": 0.1754
+    },
+    {
+     "moyenne": 0.361,
+     "brule": 0.0,
+     "noir": 0.1626
+    }
+   ],
+   "alertes": []
+  },
+  "p3": {
+   "images": 52,
+   "mesures": [
+    {
+     "moyenne": 0.188,
+     "brule": 0.0,
+     "noir": 0.2114
+    },
+    {
+     "moyenne": 0.19,
+     "brule": 0.0,
+     "noir": 0.2058
+    },
+    {
+     "moyenne": 0.196,
+     "brule": 0.0,
+     "noir": 0.1916
+    },
+    {
+     "moyenne": 0.203,
+     "brule": 0.0,
+     "noir": 0.1704
+    },
+    {
+     "moyenne": 0.213,
+     "brule": 0.0,
+     "noir": 0.1478
+    },
+    {
+     "moyenne": 0.221,
+     "brule": 0.0,
+     "noir": 0.1249
+    },
+    {
+     "moyenne": 0.227,
+     "brule": 0.0,
+     "noir": 0.1102
+    }
+   ],
+   "alertes": []
+  }
+ }
+}

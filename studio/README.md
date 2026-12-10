@@ -60,7 +60,7 @@ Poly Haven placés au centimètre, repères nommés. Un nouveau décor = un nouv
 
 | Qualité | Résolution | Échantillons | Images | Temps mesuré |
 |---|---|---|---|---|
-| apercu | 540×960 | 16 + OIDN | 1 sur 2 (12 i/s affichées en 24) | voir `docs/AUDIT_STUDIO_BLENDER.md` |
+| apercu | 540×960 | 16 + OIDN | 1 sur 2 (12 i/s affichées en 24) | **≈ 26 s/image** (décor bureau_nuit) : 9 s de vidéo = 111 images ≈ 48 min |
 | standard | 720×1280 | 48 + OIDN | toutes | — |
 | final | 1080×1920 | 96 + OIDN, flou de mouvement | toutes (24 i/s) | — |
 
@@ -76,3 +76,21 @@ de la session** : elle demande ton autorisation explicite. Tant qu'il n'est pas 
 **pas** d'humains : les plans racontent par les lieux, les objets, la lumière, les indices — comme une
 reconstitution sans acteurs. Ce qui restera hors de portée même avec MPFB2 : jeu d'acteur facial fin et
 synchronisation labiale réalistes (voir l'audit).
+
+## État au 10/12/2026 — ce qui a été réellement exécuté et vérifié
+
+| Fonction | État |
+|---|---|
+| Installation Blender 5.3.1 + OIDN (`install.sh`, `tournage.py verifier`) | ✅ testé |
+| Assets Poly Haven (catalogue, HDRI, textures PBR, modèles glTF, cache + md5) | ✅ testé (6 modèles, 2 textures, 1 HDRI) |
+| Décor `bureau_nuit` : pièce, fenêtre percée, matériaux PBR, HDRI, lampes en kelvins, brume | ✅ testé |
+| Caméra : focale, profondeur de champ, travelling, orbite, tremblé | ✅ testé (3 plans) ; panoramique écrit, pas encore rendu |
+| Étalonnage compositeur (halo, aberration, vignettage) | ✅ testé |
+| Storyboard automatique depuis script.txt (`plan`) | ✅ testé |
+| Calage des plans sur la voix, rendu avec reprise | ✅ testé |
+| Montage Blender : plans, fondus, hook, sous-titres Oswald, bouton, médaillon, voix, sons, MP4 H.264/AAC | ✅ testé (`dossiers/STUDIO-TEST/studio/apercu/apercu.mp4`) |
+| Contrôle qualité automatique (`controle.json`, `planche.jpg`) | ✅ testé |
+| Qualité `final` 1080×1920 | ⚠️ code identique, non lancé sur une vidéo entière (temps CPU) |
+| Humains photoréalistes (MPFB2 + pack MakeHuman CC0) | ⛔ en attente de ton autorisation |
+| Animation d'objets (porte, téléphone…) et de personnages | ⛔ pas encore écrit |
+| Autres décors (rue, hôtel, prison, plage…) | ⛔ à écrire (une recette JSON chacun) |
