@@ -1,0 +1,171 @@
+{
+  "nom": "bureau_nuit",
+  "description": "Bureau d'enquête la nuit : parquet ancien, murs de plâtre, grande fenêtre sur la ville, lampe de bureau allumée, pendule, loupe, dossiers.",
+  "piece": {
+    "largeur": 6.0,
+    "profondeur": 5.0,
+    "hauteur": 3.0,
+    "sol": "old_wood_floor",
+    "murs": "beige_wall_001",
+    "echelle_texture": 1.5,
+    "fenetres": [
+      {
+        "mur": "fond",
+        "centre_x": 1.6,
+        "bas": 0.95,
+        "largeur": 1.6,
+        "hauteur": 1.55
+      }
+    ]
+  },
+  "hdri": {
+    "nom": "modern_buildings_night",
+    "res": "2k",
+    "force": 0.22,
+    "rotation": 200
+  },
+  "brume": 0.012,
+  "lumieres": [
+    {
+      "type": "spot",
+      "nom": "lampe_bureau",
+      "pos": [
+        -0.5,
+        1.45,
+        1.3
+      ],
+      "cible": [
+        -0.2,
+        1.35,
+        0.79
+      ],
+      "puissance": 70,
+      "kelvin": 2800,
+      "rayon": 0.03,
+      "angle": 75
+    },
+    {
+      "type": "zone",
+      "nom": "lune_fenetre",
+      "pos": [
+        1.6,
+        3.2,
+        1.9
+      ],
+      "cible": [
+        0.6,
+        0.6,
+        0.7
+      ],
+      "taille": 1.6,
+      "puissance": 120,
+      "kelvin": 7500
+    },
+    {
+      "type": "zone",
+      "nom": "debouche",
+      "pos": [
+        -2.2,
+        -2.5,
+        2.4
+      ],
+      "cible": [
+        0,
+        1.2,
+        0.9
+      ],
+      "taille": 2.5,
+      "puissance": 25,
+      "kelvin": 4200
+    }
+  ],
+  "objets": [
+    {
+      "modele": "metal_office_desk",
+      "pos": [
+        0.0,
+        1.55,
+        0.0
+      ],
+      "rot": 0
+    },
+    {
+      "modele": "desk_lamp_arm_01",
+      "pos": [
+        -0.55,
+        1.75,
+        0.878
+      ],
+      "rot": 35
+    },
+    {
+      "modele": "mantel_clock_01",
+      "pos": [
+        0.55,
+        1.8,
+        0.79
+      ],
+      "rot": -20
+    },
+    {
+      "modele": "magnifying_glass_01",
+      "pos": [
+        0.15,
+        1.3,
+        0.795
+      ],
+      "rot": 60,
+      "rot_x": 90
+    },
+    {
+      "modele": "binder_notebook",
+      "pos": [
+        -0.25,
+        1.45,
+        0.79
+      ],
+      "rot": 10
+    },
+    {
+      "modele": "mid_century_lounge_chair",
+      "pos": [
+        -1.9,
+        0.6,
+        0.0
+      ],
+      "rot": 50
+    }
+  ],
+  "reperes": {
+    "piece": [
+      0.0,
+      1.6,
+      1.2
+    ],
+    "bureau": [
+      0.0,
+      1.5,
+      0.85
+    ],
+    "pendule": [
+      0.55,
+      1.8,
+      0.87
+    ],
+    "loupe": [
+      0.15,
+      1.3,
+      0.8
+    ],
+    "fenetre": [
+      1.6,
+      2.5,
+      1.7
+    ],
+    "lampe": [
+      -0.6,
+      1.7,
+      1.1
+    ]
+  }
+}

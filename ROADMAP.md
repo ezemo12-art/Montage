@@ -1,3 +1,11 @@
+## 10/12/2026 — Studio 100 % Blender photoréaliste
+- ✅ Moteur `studio/` + `scripts/tournage.py` (décors PBR, HDRI, lumières, caméra cinéma, Cycles+OIDN, montage Blender) — testé
+- ✅ Bibliothèque Poly Haven CC0 (modèles, textures, HDRI) avec cache — testé
+- ⏳ Humains photoréalistes : pack MakeHuman CC0 téléchargé ; MPFB2 (code tiers) en attente de ton autorisation
+- ⏳ Rendu final régulier : demande un GPU (CPU 4 cœurs ici : ~25 s/image en aperçu 540×960)
+- ⏳ Archiviste en 3D photoréaliste (à valider contre l'image officielle)
+- ⏳ Plus de décors (rue de nuit, couloir d'hôtel, prison, plage…), animation d'objets (porte, téléphone, verre)
+
 # DOSSIER 00 — Feuille de route de production
 
 Ce qui est en place ✅, ce qui manque ⏳ et ce qu'il faut pour le débloquer.

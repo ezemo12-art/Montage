@@ -24,15 +24,16 @@ Si un épisode existe déjà pour {{ID}} (production coupée : cherche "{{ID}}" 
    Note "{{ID}}" en tête d'EPISODE.md.
    HOOK : un impact qui remplit l'écran dès la première image ; aucun plan immobile de plus de 0,5 s dans les
    4 premières secondes ; l'aide-mémoire complet (titre ou image clé) visible dès 0 s.
-4. Produis, avec les seuls outils du dépôt (OUTILS : HyperFrames, engine/, motion/, scripts/) :
-   voix (python3 scripts/engine.py voix …), storyboard.json illustrant ce que dit la narration (engine/README.md),
-   compositions du système graphique (scripts/add_motion.sh) pour carte, chronologie, documents, clôture.
+4. Produis, avec les seuls outils du dépôt — DEPUIS LE 10/12/2026 TOUTES LES IMAGES VIENNENT DE BLENDER (studio/,
+   studio/README.md) : voix (ElevenLabs Kevan, ou python3 scripts/engine.py voix … en secours), transcription fr,
+   python3 scripts/tournage.py plan <dossier> --decor <décor>, relis et ajuste storyboard.json, puis
+   python3 scripts/tournage.py apercu <storyboard> et regarde studio/apercu/planche.jpg et des images des plans.
    L'Archiviste : uniquement son image officielle, jamais redessiné. Tu ne lances aucun code tiers, tu ne crées
    aucun compte, tu ne publies rien, tu ne fais aucun commit.
-5. Contrôle. python3 scripts/engine.py build … --check sans erreur ; rendu delivery. Fais relire la voix par une
+5. Contrôle. studio/apercu/controle.json sans alerte, puis python3 scripts/tournage.py final <storyboard>. Fais relire la voix par une
    transcription automatique et compare au script. Regarde la vidéo en planches à 2 images/s
    (python3 scripts/controle.py planches <video.mp4>) : ce qui est vide, figé ou plus lent se reprend.
-   Vérifie 1080×1920, 30 im/s, durée 60–90 s, polices de la DA visibles, rien sous y = 1230 px. Remplis QC.md.
+   Vérifie 1080×1920, 24 im/s, durée 60–90 s, polices de la DA visibles, rien sous y = 1230 px. Remplis QC.md.
 6. Rends. Fabrique la version légère (scripts/export_leger.sh <final.mp4>) puis écris {{RESULT}} :
    {"status": "pret" | "deja_fait" | "question" | "erreur", "titre": "...", "dossier": "dossiers/DOSSIER-XXX",
     "envoi": "chemin de la version légère", "telegram": "une phrase de quinze mots au plus",

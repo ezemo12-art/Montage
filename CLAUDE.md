@@ -1,5 +1,20 @@
 # DOSSIER 00 — criminal RIDDLE videos (Instagram / TikTok) + investigation games shop
 
+> **SINCE 10/12/2026 — BLENDER ONLY, PHOTOREALISTIC (user decision, overrides older video rules below).**
+> Every image of every NEW video is made by Blender: sets, objects, PBR materials, lighting, camera, render
+> (Cycles + OIDN) AND the final edit (Blender video sequencer: shots, captions, titles, sound, MP4 encode).
+> No AI image/video generators (ElevenLabs images, Runway), no HyperFrames, no cartoon/low-poly look for new videos.
+> Pipeline: `studio/` + `python3 scripts/tournage.py verifier|plan|image|apercu|standard|final|decors` — doc
+> `studio/README.md`, audit and measured constraints `docs/AUDIT_STUDIO_BLENDER.md`. Start of session:
+> `bash studio/install.sh` (official Blender 5.3.1 `bpy` module with OIDN in /opt/studio-venv; apt Blender 4.0 has no
+> denoiser). Assets: Poly Haven CC0 (data formats only, never a downloaded .blend), cache /opt/studio-assets.
+> Process: script → storyboard (auto draft, then review) → sets/objects → materials/lights → camera animation →
+> preview → QC (studio/<q>/controle.json + planche.jpg, look at frames) → final → edit. Never claim a feature works
+> unless it was run and checked. Humans: MakeHuman CC0 pack downloadable, but MPFB2 (third-party GPL code) needs the
+> user's explicit OK — until then no humans; tell the story through places, objects, light, hands/silhouettes.
+> ElevenLabs stays for the VOICE (and rare sound effects). Old pipeline (`scripts/enigme.py`, `engine/`,
+> `blender/toonkit.py`) is kept only to revisit past videos.
+>
 > **Since 18/11/2026 the channel makes fictional criminal / situation RIDDLES, not true stories**
 > (brief: `docs/DOSSIER00_BRIEF_ENIGMES.md`, rules: `DA.md` §1 and §6). Goal n°1: views and comments.
 > Riddle videos are built with `python3 scripts/enigme.py <enigme.json> <project> --render`

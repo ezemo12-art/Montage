@@ -13,7 +13,7 @@
 | **Slogan** | *Chaque détail cache une vérité.* |
 | **Langue** | Français |
 | **Format** | Vertical 9:16 — 1080 × 1920, 30 images/s |
-| **Style** | Animation 3D stylisée, cinématographique |
+| **Style** | **Photoréalisme cinématographique, 100 % Blender** (depuis le 10/12/2026 — voir « Image photoréaliste ») |
 | **Ambiance** | Thriller psychologique : sombre, mystérieux, immersif |
 | **Narrateur** | L'Archiviste (personnage permanent), **dans un coin de l'écran**, qui pose l'énigme et explique |
 | **Contenu** | **Énigmes criminelles et énigmes de situation** (fictives), PAS d'histoires vraies |
@@ -86,6 +86,25 @@ Règles d'une bonne énigme virale :
 - **Pas de réponse dans la vidéo** : « Écris ta réponse en commentaire » ; la solution va dans le **commentaire
   épinglé** ou la **partie 2** (fait revenir et commenter).
 - Fin qui pique l'ego : « Les vrais enquêteurs l'ont déjà trouvé. », « 90 % se trompent. »
+
+
+## Image photoréaliste — 100 % Blender (décision de l'utilisateur, 10/12/2026)
+
+Remplace, pour toutes les nouvelles vidéos, le look papier/cartoon et les images IA. Moteur : `studio/` (voir studio/README.md).
+- **Réalisme** : matériaux physiques (bois, plâtre, métal, verre, tissu, béton, eau), ombres et lumière physiquement
+  cohérentes, ciels HDRI réels, brume légère pour la profondeur. Aucune forme « jouet », aucun contour dessiné.
+- **Caméra de cinéma** : capteur plein format, focales réelles (24 mm large · 35–50 mm moyen · 85 mm gros plan),
+  profondeur de champ (f/1.8–4), obturateur 180° (flou de mouvement), mouvements lents et maîtrisés (travelling,
+  panoramique, orbite), léger tremblé d'épaule. Alterner plans larges, moyens et gros plans.
+- **Lumière** : sources motivées (lampe de bureau, fenêtre, réverbère), température en kelvins (2 700 K chaud intérieur,
+  7 500 K lune/nuit), contraste fort, noirs denses, une zone de lumière qui guide l'œil vers l'indice.
+- **Étalonnage** : AgX contraste moyen-élevé, halo léger sur les hautes lumières, aberration chromatique discrète,
+  vignettage. Palette de l'image : nuit froide + accents ambrés — l'ambre de la DA vient de la lumière.
+- **Textes à l'écran** (montage Blender) : Oswald (titres, sous-titres en capitales), IBM Plex Mono (repères) ;
+  couleurs de la DA (ivoire, ambre pour les mots clés, rouge rare). Hook en gros dès 0 s, sous-titres au-dessus des 20 %
+  du bas, bouton « explique en commentaire » sur fond rouge à la fin.
+- **Humains** : proportions réelles, jamais de personnage cartoon. Tant que le générateur d'humains n'est pas autorisé :
+  reconstitution sans visage (mains, silhouettes, dos, ombres, flou) ; jamais de visage déformé ou « IA ».
 
 ## 2. Palette officielle (5 couleurs, aucune autre)
 

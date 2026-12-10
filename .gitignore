@@ -20,3 +20,8 @@ file/*.tmp
 **/export/planches/
 calendrier.tmp
 dossiers/**/assets/plans/
+
+# Studio Blender : images intermédiaires des plans (re-rendables), journaux
+dossiers/*/studio/*/frames/
+dossiers/*/studio/*/journal.txt
+studio/__pycache__/

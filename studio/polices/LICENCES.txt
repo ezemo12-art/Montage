@@ -1,0 +1,1 @@
+Oswald (SIL Open Font License 1.1, Google Fonts) et IBM Plex Mono (SIL OFL 1.1) : polices de la DA, utilisées par le montage Blender (sous-titres, titres).
