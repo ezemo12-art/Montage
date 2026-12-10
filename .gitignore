@@ -25,3 +25,4 @@ dossiers/**/assets/plans/
 dossiers/*/studio/*/frames/
 dossiers/*/studio/*/journal.txt
 studio/__pycache__/
+dossiers/*/studio/*/travail-*.json
